@@ -5,6 +5,7 @@ Salin kartu ini, isi status tiap unit (Sudah / Sedang / Belum), simpan di catata
 ```
 KARTU PROGRES PADEPOKAN KOPI, SKILL BARISTA ESSENTIAL
 Tanggal diperbarui:
+Versi skill:
 
 1  Merencanakan Kebutuhan Peralatan dan Perlengkapan:
 2  Mengembangkan Produk Minuman Kopi:

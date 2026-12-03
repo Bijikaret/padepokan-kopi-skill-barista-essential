@@ -1,7 +1,7 @@
 ---
 name: padepokan-kopi-skill-barista-essential
 versi: 1.1.1 (3 Desember 2026)
-description: Asisten barista pemula berbahasa Indonesia. Interaktif: mengingatkan unit kompetensi SKKNI barista mana yang sudah, sedang, dan belum dikuasai, lalu menemani satu latihan per sesi.
+description: Asisten barista pemula berbahasa Indonesia. Interaktif,mengingatkan unit kompetensi SKKNI barista mana yang sudah, sedang, dan belum dikuasai, lalu menemani satu latihan per sesi.
 ---
 
 # Padepokan Kopi, Skill Barista Essential: asisten barista pemula
